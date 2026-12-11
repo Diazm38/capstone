@@ -1,0 +1,196 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>aboutme</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://use.typekit.net/rxp0ieu.css">
+	<style>
+		body{
+			padding-bottom: 200px;
+		}
+		#main {
+			display: grid;
+			grid-template-columns: 45% 55%;
+			grid-template-rows: auto auto auto;
+			align-items: center;
+			justify-content: center;
+			width: 75%;
+			margin: auto;
+			padding-top: 20px;
+		}
+		#pic {
+			width: 90%;
+			max-width: 400px;
+			margin-top: 20px;
+			margin-left: 0px;
+			justify-self: center;
+		}
+		#resume {
+			grid-area: 3/1/4/3;
+			margin-top: 50px;
+			margin-left: 0px;
+			justify-self: center;
+			width: 60%
+		}
+		h1 {
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			font-weight: 500;
+			
+		}
+		h3 {
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			font-weight: 500;
+			margin-bottom: .5em;
+			margin-top: .5em;
+			text-decoration: underline
+		}
+		#resume p {
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			font-weight: 400;
+			margin-bottom: 0px;
+			margin-top: 0px			
+		}
+		#about p {
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			font-weight: 400;
+			line-height: 1.5em;
+		}
+		#resume li {
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			font-weight: 400;
+			list-style-type: square;
+		}
+		#resume ul {
+			margin-top: 5px;
+			margin-bottom: 0px;
+			line-height: 1.6em;
+		}
+		#nav {
+			display: flex;
+			justify-content: space-evenly;
+			align-items: center;
+			list-style-type: none;
+			padding: 30px 2px 0px 20px;
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			font-size: 1.1em;
+		}
+		
+		a:link, a:visited {
+			text-decoration: none;
+			color: black;
+			font-weight: 200;
+			padding: .9em 40px;
+			display: inline-block;
+			text-align: center;
+//			background-color: red;
+		}
+		a:hover, a:active{
+			color: grey;
+		}
+		#mia a:link, #mia a:visited, #mia a:hover, #mia a:active {
+  			font-weight: 500;
+			color: black;
+		}	
+		#mia {
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			font-weight: 500;
+			font-size: 2em;
+		}
+				#line {
+    grid-area: 2/1/3/3;
+    width: 60%;
+    border: none;
+    border-top: 1px solid rgba(0,0,0,1);
+    margin: 40px auto 0px auto;
+}
+@media only screen and (max-width: 1200px) {
+		#main {
+			display: grid;
+			grid-template-columns: 1fr;
+			grid-template-rows: auto auto auto auto;
+			height: auto;
+			width: 90%;
+			gap: 20px;
+		}
+		a:link, a:visited {
+			padding: 10px;
+		}
+	#pic {
+		grid-area: 1/1/2/2;
+		width: 80%;
+		max-width: 400px;
+		justify-self: center;
+		margin-top: 0;
+		margin-left: 0px;
+	}
+	#about {
+		grid-area: 2/1/3/2;
+		padding-bottom: 0px;
+		justify-self: center;
+	}
+	#resume {
+		grid-area:  4/1/5/2;
+		width: 100%;
+		padding-top: 0;
+		margin-top: 0;
+	}
+	#line {
+    grid-area: 3/1/4/2;
+    width: 80%;
+    margin: 10px auto;
+}
+	}
+
+	</style>
+</head>
+<body>
+	<ul id="nav">
+		<li id="mia"><a href="home.html">Miriam Diaz</a></li>
+		<li><a href="home.html">Home</a></li>
+		<li><a href="graphicdesign.html">Projects</a></li>
+		<li><a href="aboutme.html">About Me</a></li>
+		<li><a href="contactme.html">Contact Me</a></li>
+	</ul>
+	<div id="main">
+		<img id="pic" src="About_me.jpg">
+	<div id="about">
+		<h1>About Me</h1>
+		<p>Born and raised in Las Vegas, I've always had an interest in art and design. Growing up, I was especially inspired by the advertisements and visuals throughout the city, which helped spark my interest in graphic design. I'm currently pursuing a Bachelor of Fine Arts in Graphic Design at the University of Nevada, Las Vegas, with a minor in Marketing. I enjoy exploring different creative approaches and finding ways to communicate ideas through visual design. As I continue my education, I'm looking forward to expanding my skills, gaining new experiences, and developing my own creative style.</p>
+		</div>
+		<hr id="line">
+		<div id="resume">
+		<h3>Education</h3>
+		<p>Expected 5/2028 <br> University of Las Vegas, Nevada - Bachelor of Fine Arts in Graphic Design</p>
+			<ul>
+				<li>Dean’s List: Fall 2024 - Fall 2025</li>
+			</ul>
+			<br>
+			<p>2020 to 2024 <br> West Career &amp; Technical Academy</p>
+			<ul>
+				<li>Graduated with an emphasis in Graphic Design and Animation</li>
+			</ul>
+		<h3>Experience</h3>
+		<p>2026 to present <br>Assistant Multimedia Content Creator</p>
+			<ul>
+			<li>Created and Rebranded the UNLV IT Social Media to create more engagement</li>
+			<li>Create signage and content for awareness and alert campaigns.</li>
+			</ul>
+		<br>
+		<p>2025 to present <br> Office Assistant</p>
+			<ul>
+				<li>Answer and execute phone calls for effective communication and problem resolution.</li>
+				<li>Provide translation support for Spanish speaking vendors, ensuring clear communication and smooth coordination of services.</li>
+			</ul>
+		<p>2024-2025 <br> Classroom Technology Services Technician</p>
+			<ul>
+				<li>Answer and provide IT assistance over the phone while keeping professionalism
+				</li>
+				<li>Provide quick support and guidance to ensure the best solution for the client</li>
+			</ul>
+		</div>
+		</div>
+</body>
+</html>

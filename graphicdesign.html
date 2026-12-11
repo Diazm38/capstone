@@ -1,0 +1,220 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>graphicdesign</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://use.typekit.net/rxp0ieu.css">
+		<style>
+			body {
+				height: 1000px;
+			}
+			#star {
+				grid-area: 1/1/2/2;
+			}
+			#cocolove {
+				grid-area: 1/2/2/3;
+			}
+			#monez {
+				grid-area: 2/1/3/2;
+			}
+			#hwb {
+				grid-area: 2/2/3/3;
+			}
+			.work {
+ 			 	display: flex;
+ 				flex-direction: column;
+				align-items: center; 
+				justify-content: center;
+ 				text-align: center;
+			}
+		#works {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+	//		background-color: red;
+			margin: auto;	
+			width: 65%;
+			column-gap: 0px;
+			height: 700px;
+		}
+		h1 {
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			font-weight: 500;
+			text-align: center;
+			padding-top: 20px;
+			font-size: 2rem;
+			margin-bottom: 1.5em;
+		}
+		h2 {
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			font-weight: 400;
+			font-size: 1.2rem;
+		}
+			#nav {
+			display: flex;
+			justify-content: space-evenly;
+			align-items: center;
+			list-style-type: none;
+			padding: 30px 2px 0px 20px;
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			font-size: 1.1em;
+		}
+		img {
+		width: 70%;
+		}
+		a:link, a:visited {
+			text-decoration: none;
+			color: black;
+			font-weight: 200;
+			padding: .9em 40px;
+			display: inline-block;
+			text-align: center;
+		}
+		a:hover, a:active{
+			color: grey;
+		}
+		#mia a:link, #mia a:visited, #mia a:hover, #mia a:active {
+  			font-weight: 500;
+			color: black;
+		}	
+		#mia {
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			font-weight: 500;
+			font-size: 2em;
+		}
+@media only screen and (max-width: 1000px) {
+		#works {
+			display: grid;
+			grid-template-columns: 1fr;
+			grid-template-rows: 1fr 1fr 1fr 1fr;
+		}
+		a:link, a:visited {
+			padding: 10px;
+		}
+				#star {
+				grid-area: 1/1/2/2;
+			}
+			#cocolove {
+				grid-area: 2/1/3/2;
+			}
+			#monez {
+				grid-area: 3/1/4/2;
+			}
+			#hwb {
+				grid-area: 4/1/5/2;
+			}
+	}
+.work img {
+    cursor: pointer;
+}
+#popup {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+}
+#popup-content {
+    background-color: white;
+    width: 70%;
+    max-width: 750px;
+    padding: 30px;
+    border-radius: 15px;
+    position: relative;
+    text-align: center;
+}
+
+#popup-image {
+    width: 100%;
+    max-height: 65vh;
+    object-fit: contain;
+}
+
+#popup-title {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 1.2rem;
+    margin-bottom: 0;
+}
+#close {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    font-size: 25px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+}
+	</style>
+</head>
+<body>
+			<ul id="nav">
+		<li id="mia"><a href="home.html">Miriam Diaz</a></li>
+		<li><a href="home.html">Home</a></li>
+		<li><a href="graphicdesign.html">Projects</a></li>
+		<li><a href="aboutme.html">About Me</a></li>
+		<li><a href="contactme.html">Contact Me</a></li>
+	</ul>
+	<h1>Projects</h1>
+<div id="works">
+	<div class="work" id="star">
+		<img id="blue" src="Blue.png">
+			<h2>Starbucks Blueberry Campaign</h2>
+	</div>
+	<div class="work" id="cocolove">
+		<img id="coco" src="coco.jpg">
+			<h2>Coco Love Rebrand</h2>
+	</div>
+	<div class="work" id="monez">
+		<img id="mon" src="money.png">
+			<h2>Australian Currency Redesign</h2>
+	</div>
+	<div class="work" id="hwb">
+		<img id="it" src="HWB.png">
+			<h2>UNLV IT Visual</h2>
+	</div>
+</div>
+	<div id="popup">
+    <div id="popup-content">
+        <span id="close">&times;</span>
+        <img id="popup-image" src="Blue.png">
+        <h2 id="popup-title"></h2>
+    </div>
+</div>
+	<script>
+		var popup = document.getElementById("popup");
+		var popupImage = document.getElementById("popup-image");
+		var popupTitle = document.getElementById("popup-title");
+		var close = document.getElementById("close");
+		var images = 		document.querySelectorAll(".work img");
+	images.forEach(function(image) {
+    image.onclick = function() {
+        popupImage.src = this.src;
+        var title = this.parentElement.querySelector("h2").innerText;
+        popupTitle.innerText = title;
+        popup.style.display = "flex";
+    };
+
+});
+
+// Close when X is clicked
+close.onclick = function() {
+    popup.style.display = "none";
+};
+
+// Close when background is clicked
+popup.onclick = function(event) {
+    if (event.target == popup) {
+        popup.style.display = "none";
+    }
+};
+
+</script>
+</body>
+</html>
